@@ -20,9 +20,11 @@ Includes:
 * Bootstrap CSS
 
 ## Laravel Breeze
-Auth Scaffolding and GUI using Blade and Tailwind CSS.\
+Auth Scaffolding and GUI using Blade and Tailwind CSS.
+
 Avoids:
 * Vue.js
+
 Includes:
 * Blade
 * Tailwind CSS
